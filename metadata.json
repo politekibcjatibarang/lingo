@@ -1,0 +1,6 @@
+{
+  "name": "Politek IBC Language World",
+  "description": "Platform belajar bahasa Inggris gamifikasi bergaya dunia 3D untuk pelajar Indonesia dengan kurikulum CEFR A1 hingga B2.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
